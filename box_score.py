@@ -10,4 +10,29 @@ team = [
 def three_pct(player):
     if player['3pa'] == 0:
         return 0.0
-    return
+    return (player['3pm']/player['3pa']) *100
+
+def fieldgoal_pct(player):
+    if player['fga'] ==0:
+        return 0.0
+    return (player['fgm']/player['fga']) *100
+
+def freethrow_pct(player):
+    if player['fta'] ==0:
+        return 0.0
+    return (player['ftm']/player['fta']) *100
+
+def points(player):
+    return 2 * player['fgm'] + player['3pm'] + players['ftm']
+
+def effective_fg(player):
+    if player['fga'] ==0:
+        return 0.0
+    return (player['fgm'] + 0.5 * player['3pm'])/player['fga'] * 100
+
+def trueshooting_pct(player):
+    denominator = 2 *(player['fga'] +.44 *player['fga']) *100
+    if denominator ==0:
+        return 0.0
+    return (points('player')) / denominator) *100
+    
