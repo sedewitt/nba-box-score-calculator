@@ -37,5 +37,13 @@ def trueshooting_pct(player):
     return (points(player) / denominator) *100
 
 
+for player in team:
+    pts = round(points(player),1)
+    fg = round(fieldgoal_pct(player),1)
+    three = round(three_pct(player),1)
+    efg = round(effective_fg(player),1)
+    ts = round(trueshooting_pct(player),1)
+    print(f'{player['name']}: {pts} pts | fg {player['fgm']}/{player['fga']} ({fg}%) | 3p {player['3pm']}/ {player['3pa']} ({three}%) | efg ({efg}%) | ts ({ts}%)')
+   
 
     
