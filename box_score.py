@@ -1,0 +1,13 @@
+team = [
+    {'name':'curry', 'fgm':8.7, 'fga':18.6, '3pm':4.4, '3pa':11.3, 'ftm':4.7, 'fta':5.1},
+    {'name':'flagg', 'fgm':8.0, 'fga':17.1, '3pm':1.0, '3pa':3.5, 'ftm':4.0, 'fta':4.9},
+    {'name':'lebron', 'fgm':8.0, 'fga':15.7, '3pm':1.3, '3pa':4.2, 'ftm':4.0, 'fta':5.4},
+    {'name':'maxey', 'fgm':9.9, 'fga':21.4, '3pm':3.1, '3pa':8.6, 'ftm':5.3, 'fta':6.0},
+    {'name':'doncic', 'fgm':10.8, 'fga':22.8, '3pm':4.0, '3pa':10.8, 'ftm':7.9, 'fta':10.1},
+    {'name':'adams', 'fgm':2.2, 'fga':4.3, '3pm':0, '3pa':0, 'ftm':1.5, 'fta':2.5},
+]    
+    
+def three_pct(player):
+    if player['3pa'] == 0:
+        return 0.0
+    return
