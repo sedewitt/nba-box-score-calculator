@@ -36,6 +36,18 @@ def trueshooting_pct(player):
         return 0.0
     return (points(player) / denominator) *100
 
+name = input('name')
+fgm = float(input('fieldgoals made'))
+fga = float(input('fieldgoals attempted'))
+threem = float(input('3point made'))
+threea = float(input('3point attempted'))
+ftm = float(input('free throw made'))
+fta = float(input('free throw attempted'))
+
+new_player = {'name': name,'fgm':fgm,'fga':fga,'3pm':threem,'3pa':threea,'ftm':ftm,'fta':fta}
+team.append(new_player)
+
+
 
 for player in team:
     pts = round(points(player),1)
@@ -48,7 +60,7 @@ for player in team:
 
 
 best_ts = 0
-best_name = 0
+best_name = ''
 
 for player in team:
     ts = round(trueshooting_pct(player),1)
@@ -57,3 +69,6 @@ for player in team:
         best_name = player['name']
         
 print(f'Best shooter: {best_name} ({best_ts}% TS)')
+
+
+ 
