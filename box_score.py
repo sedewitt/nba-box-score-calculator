@@ -46,4 +46,14 @@ for player in team:
     print(f'{player['name']}: {pts} pts | fg {player['fgm']}/{player['fga']} ({fg}%) | 3p {player['3pm']}/ {player['3pa']} ({three}%) | efg ({efg}%) | ts ({ts}%)')
    
 
-    
+
+best_ts = 0
+best_name = 0
+
+for player in team:
+    ts = round(trueshooting_pct(player),1)
+    if ts > best_ts:
+        best_ts = ts
+        best_name = player['name']
+        
+print(f'Best shooter: {best_name} ({best_ts}% TS)')
